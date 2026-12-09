@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/build/out/
+/runtime/
+/chrome/
+/stage/
+*.exe
+*.zip
+settings.json
+.venv/

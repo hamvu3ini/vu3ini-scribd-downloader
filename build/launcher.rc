@@ -1,0 +1,23 @@
+1 ICON "app.ico"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Sasanka Boruah (VU3INI)"
+      VALUE "FileDescription", "VU3INI Scribd Downloader"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductName", "VU3INI Scribd Downloader"
+      VALUE "ProductVersion", "1.0.0"
+      VALUE "LegalCopyright", "Sasanka Boruah, VU3INI. Personal use only."
+      VALUE "OriginalFilename", "VU3INI Scribd Downloader.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
